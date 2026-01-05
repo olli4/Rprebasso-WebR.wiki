@@ -46,12 +46,3 @@ prebas(ARGUMENTS)
 ```
 
 replacing `ARGUMENTS` with your own arguments.
-
-# ...But does it work?
-
-Currently, running `prebas` in interactive WebR results in an error:
-
-```
-fatal Fortran runtime error(/tmp/RtmpTpdh3j/file1afd19a8/Rprebasso/src/A_routines.f90:2380): Internal error: RUNTIME_CHECK(TypeCode(CAT, KIND) == x.type()) failed at /root/flang-wasm/llvm-project/flang/runtime/reduction-templates.h(84)
-Aborted()
-```
