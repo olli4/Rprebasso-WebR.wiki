@@ -10,7 +10,7 @@ To install Rprebasso in [interactive WebR](https://webr.r-wasm.org/latest/):
 install.packages(
   'Rprebasso', 
   repos = c(
-    'https://olli4.github.io/Rprebasso-WebR/',
+    'https://hamk-uas.github.io/Rprebasso-WebR/',
     'https://repo.r-wasm.org/'
   )
 )
@@ -28,7 +28,7 @@ const webR = await import('https://webr.r-wasm.org/latest/webr.mjs').then(
   }
 );
 
-await webR.installPackages(packages="Rprebasso", {repos: ['https://olli4.github.io/Rprebasso-WebR/', 'https://repo.r-wasm.org/']});
+await webR.installPackages(packages="Rprebasso", {repos: ['https://hamk-uas.github.io/Rprebasso-WebR/', 'https://repo.r-wasm.org/']});
 await webR.evalR('library(Rprebasso)');
 ```
 
